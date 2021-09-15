@@ -1,4 +1,5 @@
 Welcome to the html-learning wiki!
+
 # Wiki
 
 ![GitHub commit activity](https://img.shields.io/github/commit-activity/m/mcjoules/html-learning?color=brightgreen&logo=Github)
@@ -23,7 +24,7 @@ I am trying to put what I have learnt into this little web build project, starti
 
 **Table of Content**
 
-- [Basic-HTML-learning](#basic-html-learning)
+- [Wiki](#wiki)
   - [Project](#project)
   - [Progress](#progress)
     - [Basic HTML](#basic-html)
