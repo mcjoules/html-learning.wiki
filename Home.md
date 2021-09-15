@@ -1,4 +1,4 @@
-Welcome to the html-learning wiki!
+Welcome to the html-learning wiki! ^^
 
 # Wiki
 
