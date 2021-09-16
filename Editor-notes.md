@@ -65,6 +65,21 @@ The default rule configuration disables MD013/line-length because many files inc
 
 </details>
 
+<details>
+  <summary>Clone a Repository to VS Code</summary>
+
+Rules can be enabled, disabled, and customized by creating a JSON file named `.markdownlint.jsonc` / `.markdownlint.json` or a YAML file named `.markdownlint.yaml` / `.markdownlint.yml` or a JavaScript file named `.markdownlint.js` in any directory of a project.  
+
+The default rule configuration disables MD013/line-length because many files include lines longer than the conventional 80 character limit:  
+
+```json
+{
+    "MD013": false
+}
+```
+
+</details>
+
 ### Atom
 
 #### Packages
