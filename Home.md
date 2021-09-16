@@ -1,5 +1,5 @@
 Welcome to the HTML-learning wiki! ^^  
-I have gathered all my learning notes in this GitHub wiki
+I have gathered all my learning notes in this GitHub wiki (see pages in wiki)
 
 #### GitHub
 
