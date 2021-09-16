@@ -68,15 +68,13 @@ The default rule configuration disables MD013/line-length because many files inc
 <details>
   <summary>Clone a Repository to VS Code</summary>
 
-Rules can be enabled, disabled, and customized by creating a JSON file named `.markdownlint.jsonc` / `.markdownlint.json` or a YAML file named `.markdownlint.yaml` / `.markdownlint.yml` or a JavaScript file named `.markdownlint.js` in any directory of a project.  
+1. `Ctrl`+`Shift`+`P` > Open "Command Palette"  
+2. "Git: Clone"  
+3. Input: Provide repository URL  
+4. Select Folder for clone location  
 
-The default rule configuration disables MD013/line-length because many files include lines longer than the conventional 80 character limit:  
-
-```json
-{
-    "MD013": false
-}
-```
+!!Syncing will not work (push, pull) if the repo is cloned into another repo.  
+See [Git clone into another git repo](https://stackoverflow.com/questions/10360342/git-clone-into-another-existing-git-repo)
 
 </details>
 
