@@ -1,3 +1,6 @@
+Welcome to the HTML-learning wiki! ^^  
+I have gathered all my learning notes in this GitHub wiki
+
 #### GitHub
 
 ![GitHub commit activity](https://img.shields.io/github/commit-activity/m/mcjoules/html-learning?color=brightgreen&logo=Github)  
@@ -21,9 +24,6 @@
 <a href="https://www.freecodecamp.org/" target="_blank"><img alt="freeCodeCamp shields.io" src="https://img.shields.io/static/v1?label=freeCodeCamp&message=resource&color=yellow&logo=freeCodeCamp"></a>  
 <a href="https://www.codecademy.com/learn" target="_blank"><img alt="Codecademy shields.io" src="https://img.shields.io/static/v1?label=Codecademy&message=resource&color=yellow&logo=Codecademy"></a>  
 <a href="https://stackoverflow.com/" target="_blank"><img alt="stack overflow shields.io>" src="https://img.shields.io/static/v1?label=Stack Overflow&message=resource&color=yellow&logo=Stack Overflow"></a>
-
-Welcome to the html-learning wiki! ^^  
-I have gathered all my learning notes in this GitHub wiki
 
 ## Project
 
